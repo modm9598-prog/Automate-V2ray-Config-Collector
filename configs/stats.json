@@ -6,8 +6,8 @@
   "by_country": {
     "US": 4
   },
-  "avg_latency_ms": 874.5,
-  "updated_at": "2026-12-26T02:32:51.310769+00:00",
+  "avg_latency_ms": 1417.8,
+  "updated_at": "2026-12-26T04:32:26.544309+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
