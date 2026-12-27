@@ -1,21 +1,19 @@
 {
-  "total": 3,
+  "total": 1,
   "by_protocol": {
-    "vmess": 3
+    "vmess": 1
   },
   "by_country": {
-    "US": 3
+    "US": 1
   },
-  "avg_latency_ms": 886.3,
-  "updated_at": "2026-12-27T08:31:32.525830+00:00",
+  "avg_latency_ms": 4512.0,
+  "updated_at": "2026-12-27T10:24:55.531403+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
     "vmess.txt"
   ],
-  "country_files": [
-    "country_US.txt"
-  ],
+  "country_files": [],
   "network_files": [
     "network_ws.txt"
   ]
