@@ -1,27 +1,20 @@
 {
-  "total": 7,
+  "total": 2,
   "by_protocol": {
-    "vless": 4,
-    "ss": 1,
     "vmess": 2
   },
   "by_country": {
-    "US": 7
+    "US": 2
   },
-  "avg_latency_ms": 130.6,
-  "updated_at": "2026-12-26T22:20:27.296805+00:00",
+  "avg_latency_ms": 381.0,
+  "updated_at": "2026-12-27T00:21:46.408392+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
-    "ss.txt",
-    "vless.txt",
     "vmess.txt"
   ],
-  "country_files": [
-    "country_US.txt"
-  ],
+  "country_files": [],
   "network_files": [
-    "network_tcp.txt",
     "network_ws.txt"
   ]
 }
