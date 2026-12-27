@@ -1,2 +1,1 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@piracy-android.video-streams.org:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=piracy-android.video-streams.org&type=ws&headerType=none&host=piracy-android.video-streams.org&path=%2Fws#UN%20%7C%20piracy-android.video-streams.org%20%7C%20173ms
-vless://21c3e20d-f0e2-4d6c-b489-bc8801686fed@152.67.255.223:443?type=ws&host=152.67.255.223&path=/#US%20%7C%20152.67.255.223%20%7C%20192ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@imaginary-warren.video-streams.org:443?&security=tls&fp=chrome&sni=imaginary-warren.video-streams.org&type=ws&headerType=none&host=imaginary-warren.video-streams.org&path=%2Fws#UN%20%7C%20imaginary-warren.video-streams.org%20%7C%20339ms
