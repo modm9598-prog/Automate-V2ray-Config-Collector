@@ -1,21 +1,21 @@
 {
-  "total": 107,
+  "total": 108,
   "by_protocol": {
-    "vmess": 12,
-    "ss": 85,
-    "vless": 7,
-    "reality": 3
+    "ss": 83,
+    "vmess": 13,
+    "reality": 3,
+    "vless": 9
   },
   "by_country": {
-    "US": 58,
-    "CA": 29,
-    "HK": 2,
+    "CA": 28,
+    "US": 59,
     "MX": 5,
-    "GB": 10,
-    "UN": 3
+    "HK": 2,
+    "GB": 9,
+    "UN": 5
   },
-  "avg_latency_ms": 294.0,
-  "updated_at": "2026-12-28T18:30:31.581350+00:00",
+  "avg_latency_ms": 176.0,
+  "updated_at": "2026-12-28T20:25:57.688994+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
