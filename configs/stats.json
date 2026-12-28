@@ -1,39 +1,34 @@
 {
-  "total": 130,
+  "total": 116,
   "by_protocol": {
-    "ss": 113,
-    "reality": 2,
-    "vmess": 13,
+    "ss": 101,
+    "vmess": 12,
     "vless": 1,
-    "trojan": 1
+    "reality": 2
   },
   "by_country": {
-    "US": 33,
-    "UN": 7,
-    "GB": 5,
-    "CA": 12,
     "HK": 1,
-    "JP": 23,
-    "MX": 3,
-    "TW": 2,
-    "NZ": 1,
-    "ES": 6,
-    "DE": 28,
-    "NL": 2,
-    "KZ": 2,
-    "FR": 1,
+    "US": 34,
+    "CA": 11,
+    "GB": 19,
+    "MX": 1,
+    "FR": 3,
+    "DE": 31,
+    "IS": 1,
+    "KZ": 3,
     "MD": 2,
     "EE": 1,
-    "KR": 1
+    "NL": 3,
+    "ES": 5,
+    "BE": 1
   },
-  "avg_latency_ms": 301.4,
-  "updated_at": "2026-12-28T00:25:28.551355+00:00",
+  "avg_latency_ms": 232.6,
+  "updated_at": "2026-12-28T02:39:04.367978+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
     "reality.txt",
     "ss.txt",
-    "trojan.txt",
     "vless.txt",
     "vmess.txt"
   ],
@@ -41,14 +36,13 @@
     "country_CA.txt",
     "country_DE.txt",
     "country_ES.txt",
+    "country_FR.txt",
     "country_GB.txt",
-    "country_JP.txt",
-    "country_MX.txt",
-    "country_UN.txt",
+    "country_KZ.txt",
+    "country_NL.txt",
     "country_US.txt"
   ],
   "network_files": [
-    "network_raw.txt",
     "network_tcp.txt",
     "network_ws.txt"
   ]
