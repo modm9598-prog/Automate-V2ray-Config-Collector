@@ -1,25 +1,24 @@
 {
-  "total": 83,
+  "total": 81,
   "by_protocol": {
-    "ss": 70,
-    "vmess": 7,
-    "vless": 4,
-    "reality": 2
+    "ss": 71,
+    "vmess": 8,
+    "vless": 1,
+    "trojan": 1
   },
   "by_country": {
-    "US": 40,
+    "US": 39,
+    "CA": 27,
     "MX": 6,
-    "GB": 5,
-    "CA": 29,
-    "UN": 3
+    "GB": 9
   },
-  "avg_latency_ms": 151.7,
-  "updated_at": "2026-12-28T06:48:48.624556+00:00",
+  "avg_latency_ms": 166.6,
+  "updated_at": "2026-12-28T08:51:16.874931+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
-    "reality.txt",
     "ss.txt",
+    "trojan.txt",
     "vless.txt",
     "vmess.txt"
   ],
@@ -27,7 +26,6 @@
     "country_CA.txt",
     "country_GB.txt",
     "country_MX.txt",
-    "country_UN.txt",
     "country_US.txt"
   ],
   "network_files": [
