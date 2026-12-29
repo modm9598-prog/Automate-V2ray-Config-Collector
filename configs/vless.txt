@@ -1,2 +1,4 @@
-vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?type=ws&host=d37bawnvqx75hf.cloudfront.net&path=/yay#UN%20%7C%20aisplay.ais.co.th%20%7C%201765ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#CA%20%7C%20151.101.65.242%20%7C%203884ms
+vless://53f28446-c866-4e3a-ba8e-be9e888d90a8@129.146.20.52:52709?&type=ws&headerType=none&host=129.146.20.52&path=%2F#US%20%7C%20129.146.20.52%20%7C%20127ms
+vless://53f28446-c866-4e3a-ba8e-be9e888d90a8@129.146.20.52:52709?type=ws&host=129.146.20.52&path=/#US%20%7C%20129.146.20.52%20%7C%20152ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@199.232.153.242:443?&security=tls&fp=chrome&sni=anecdotal-part.video-streams.org&type=ws&headerType=none&host=anecdotal-part.video-streams.org&path=%2Fws#US%20%7C%20199.232.153.242%20%7C%20353ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?&security=tls&fp=chrome&sni=joyfuller-altruists.quick-cdn.net&type=ws&headerType=none&host=joyfuller-altruists.quick-cdn.net&path=%2Fws#UN%20%7C%20joyfuller-altruists.quick-cdn.net%20%7C%20561ms
