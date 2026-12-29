@@ -1,2 +1,1 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#CA%20%7C%20151.101.65.242%20%7C%20571ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.21.242:443?&security=tls&fp=chrome&sni=imaginary-warren.video-streams.org&type=ws&headerType=none&host=imaginary-warren.video-streams.org&path=%2Fws#US%20%7C%20151.101.21.242%20%7C%20581ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.129.242:443?security=tls&type=ws&path=%2Fws&host=joyfuller-altruists.quick-cdn.net&packetEncoding=xudp&sni=joyfuller-altruists.quick-cdn.net&fp=firefox#CA%20%7C%20151.101.129.242%20%7C%20486ms
