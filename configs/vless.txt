@@ -1,2 +1,2 @@
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@guessable-turnpikes.cdn-content.com:443?security=tls&type=ws&path=%2Fws&host=guessable-turnpikes.cdn-content.com&packetEncoding=xudp&sni=guessable-turnpikes.cdn-content.com&fp=chrome&encryption=none#UN%20%7C%20guessable-turnpikes.cdn-content.com%20%7C%20227ms
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#CA%20%7C%20151.101.65.242%20%7C%202575ms
+vless://376a3c7f-f765-403d-ab16-b8ff7fed1f1a@aisplay.ais.co.th:80?type=ws&host=d37bawnvqx75hf.cloudfront.net&path=/yay#UN%20%7C%20aisplay.ais.co.th%20%7C%201765ms
+vless://d2285863-72f2-4ba5-8046-21f5066877ab@151.101.65.242:443?&security=tls&fp=chrome&sni=barbered-mattocks.video-streams.org&type=ws&headerType=none&host=barbered-mattocks.video-streams.org&path=%2Fws#CA%20%7C%20151.101.65.242%20%7C%203884ms
