@@ -1,15 +1,15 @@
 {
-  "total": 16,
+  "total": 18,
   "by_protocol": {
     "ss": 2,
-    "vmess": 14
+    "vmess": 16
   },
   "by_country": {
-    "US": 14,
+    "US": 16,
     "CA": 2
   },
-  "avg_latency_ms": 496.1,
-  "updated_at": "2027-01-02T08:31:16.765756+00:00",
+  "avg_latency_ms": 701.6,
+  "updated_at": "2027-01-02T10:23:12.124409+00:00",
   "stale": false,
   "country_min_configs": 3,
   "protocol_files": [
